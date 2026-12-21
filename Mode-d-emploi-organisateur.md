@@ -174,15 +174,17 @@ génère un temporaire robuste, groupes lisibles sans caractères
 ambigus, et pousse `droneviewer-recuperation.html` vers ce téléphone
 confirmé, association demandée par la carte si besoin et envoi
 réessayé pendant 5 minutes. Acceptez le fichier. C'est un unique fichier HTML léger, tout
-intégré, style et script inline, aucune ressource externe,
+intégré, style inline, aucune ressource externe,
 ouverture hors ligne sur le téléphone. Le mot de passe, seul
-en gros bloc, est copié dans le presse-papiers à l'ouverture
-si le navigateur l'autorise, bouton « Copier le mot de passe »
-toujours présent en secours. Sous le mot de passe, le fichier
+en gros bloc sélectionnable, se copie manuellement : le bouton
+copier, non fonctionnel sous Chrome Android, a été retiré.
+Sous le mot de passe, le fichier
 rappelle de le changer immédiatement dans l'admin, de
 supprimer le fichier, de désappairer l'appareil ensuite, et
 donne le mode en cours, AP ou Client, les URL portail et admin
-cliquables, l'IP de la carte, et, si le partage de connexion
+cliquables, admin direct par le port 8080 quand il est exposé,
+l'adresse du flux DrVr seule sur sa ligne dans un bloc
+sélectionnable, l'IP de la carte, et, si le partage de connexion
 Internet via Bluetooth du téléphone est actif, l'IP du
 téléphone passerelle et celle de la carte sur ce partage. Le temporaire n'est actif
 qu'après transfert confirmé complet, 10 minutes, usage unique,
