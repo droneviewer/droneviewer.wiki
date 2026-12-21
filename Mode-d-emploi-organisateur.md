@@ -175,6 +175,27 @@ répond et accepte obtient le fichier : l'opérateur, à
 l'initiative, est très probablement ce premier. Si ce n'était
 pas votre téléphone, recommencez.
 
+Si vous désassociez droneviewer sur le téléphone mais que la
+carte le croit encore appairé, le premier envoi peut être
+refusé avant tout transfert, sans demande d'association :
+association résiduelle, cas réel du 2026-12-21 à 23 h 58.
+La carte oublie alors son ancienne association, redemande
+l'association au même téléphone et réessaie le fichier dans
+le même sablier, sans s'élargir aux appareils inconnus ;
+l'historique qui fait reconnaître votre téléphone est
+conservé. Écran Bluetooth ouvert, acceptez la nouvelle
+demande puis le fichier.
+
+Côté Android, droneviewer peut aussi apparaître simplement
+« enregistré » dans les appareils Bluetooth, sans connexion
+possible en touchant son nom : c'est l'appareil associé
+mémorisé par le téléphone, pas une connexion active. La
+carte se présente en classe ordinateur, profils téléphone,
+contacts, SIM et audio désactivés ; il ne reste aucun profil
+à connecter depuis le téléphone, et c'est normal. L'envoi de
+fichier est initié par la carte pendant la récupération,
+pas en touchant droneviewer dans la liste Android.
+
 Seulement si le test est arrivé sur votre téléphone, bouton
 « Envoyer le mot de passe temporaire à cet appareil » : la carte
 génère un temporaire robuste, groupes lisibles sans caractères
