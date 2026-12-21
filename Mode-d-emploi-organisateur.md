@@ -47,7 +47,14 @@ elle est connue.
 Les rubriques de la page s'ouvrent ou se referment toutes seules selon
 que la carte est en point d'accès ou connectée à un réseau connu : on ne
 voit d'abord que l'utile du moment. Toucher un titre ouvre ou referme la
-rubrique.
+rubrique. Les fonctionnalités métier, le service rendu, passent avant
+les fonctionnalités techniques. En point d'accès, le streaming live
+d'abord : relais, enregistrement, bascule, Internet Gateway, services
+utiles au vol. En client, le multimédia d'abord : enregistrement,
+démo, relais, services dont le DLNA hors vol. La rubrique Mise à jour
+est repliée par défaut dans les deux modes ; son titre montre le nombre
+de commits en attente et un bouton vers l'onglet News, le retour en
+arrière est dedans.
 
 Chaque bouton d'action affiche « En cours… », puis la page revient
 exactement où elle était — même onglet, même rubrique, même position —
