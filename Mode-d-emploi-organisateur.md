@@ -39,6 +39,7 @@ et ordonnées selon le mode, du plus utile au moins nécessaire.
 ## Administration
 
 L'admin, protégée par mot de passe, reste disponible pendant la diffusion.
+Sur téléphone, ses champs longs tiennent dans la largeur de l'écran.
 Le bouton « Portail », dans l'en-tête à droite du globe Internet, ramène à la partie publique ;
 symétriquement, le bouton « Organisateur » du portail ouvre l'admin.
 En haut, le « Now playing » dit d'un coup d'œil ce qui se passe : source du
