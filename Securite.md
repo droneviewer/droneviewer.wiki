@@ -70,8 +70,10 @@ apparente est assumée et nécessaire. Elle est bornée :
   temporaire n'est activé qu'après transfert Bluetooth confirmé
   complet, hash seul conservé, 10 minutes, cinq essais de
   connexion au plus ; échec ou refus = temporaire jeté, non
-  activé. Il n'ouvre que le changement forcé, avant tout autre
-  accès admin, puis il est refusé. La carte ne reçoit plus
+  activé. Il n'ouvre que le changement forcé, par une page dédiée
+  sans Basic Auth, le navigateur pouvant garder l'ancien mot de
+  passe en cache, puis il est refusé. Un ancien mot de passe
+  renvoyé automatiquement ne brûle pas les cinq essais. La carte ne reçoit plus
   aucun fichier de récupération. Aucune MAC n'est saisie : le
   scoring local et auditable est un signal, pas une preuve, une
   MAC se falsifie et les téléphones en randomisent. Le risque

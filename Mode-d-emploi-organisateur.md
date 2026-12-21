@@ -145,7 +145,8 @@ demande elle-même l'association, acceptez sur le téléphone
 d'accès). Un appareil connecté, par exemple un partage
 Bluetooth Internet en cours, n'est pas purgé. Puis elle pousse un fichier de test sans secret,
 `droneviewer-test-transfert.html` — test de transfert
-seulement, aucun mot de passe dedans — vers le téléphone
+seulement, aucun mot de passe dedans, avec les liens
+cliquables et les IP comme le fichier temporaire — vers le téléphone
 retenu et réessaie pendant 5 minutes : acceptez le fichier,
 sans réappuyer. Le bouton d'envoi du mot de passe temporaire
 reste grisé tant que ce test n'a pas réussi, transfert
@@ -196,9 +197,11 @@ téléphone passerelle et celle de la carte sur ce partage. Le temporaire n'est 
 qu'après transfert confirmé complet, 10 minutes, usage unique,
 cinq essais de connexion au plus ; échec ou refus de transfert =
 temporaire jeté, non activé, pas de doute de réception.
-Connectez-vous à l'admin avec le temporaire du fichier reçu : le
-changement de mot de passe est demandé aussitôt, avant tout autre
-accès, puis le temporaire est refusé. Supprimez le fichier reçu.
+Ouvrez le lien « Changer le mot de passe » du fichier, collez le
+temporaire, choisissez le nouveau : page dédiée sans connexion
+préalable, car le navigateur peut garder l'ancien mot de passe en
+cache et ne jamais proposer la saisie du temporaire. Le temporaire
+est ensuite refusé. Supprimez le fichier reçu.
 Aucune adresse MAC à saisir. iOS ne reçoit pas de fichier
 Bluetooth : secours par SSH avec clé, ou téléphone Android à côté
 de la carte. Le changement volontaire de mot de passe reste
