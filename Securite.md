@@ -26,9 +26,9 @@ apparente est assumée et nécessaire. Elle est bornée :
   carte : le bouton « Test BT MAC » ouvre la fenêtre Bluetooth
   de 5 minutes. Rien à
   préparer à l'avance : d'abord « Test BT MAC », fichier de test
-  sans secret poussé par la carte vers l'appareil candidat du
-  scoring, MAC tronquée et raisons affichées, rien envoyé en cas
-  d'égalité, 3 tests au plus par fenêtre. Seulement après ce
+  sans secret poussé par la carte vers le téléphone retenu,
+  rien envoyé si plusieurs téléphones sont possibles, 3 tests
+  au plus par fenêtre. Seulement après ce
   test reçu sur son téléphone, l'opérateur confirme l'envoi :
   la carte génère un temporaire robuste, alphabet sans
   caractères ambigus, usage unique, et pousse le fichier vers

@@ -80,13 +80,12 @@ bouton « Test BT MAC », qui ouvre lui-même la fenêtre Bluetooth.
 Si le téléphone propose d'associer `droneviewer`, acceptez :
 la carte accepte automatiquement toute demande d'association,
 sans code ni confirmation de son côté.
-La carte désigne l'appareil candidat du scoring
-(MAC tronquée, score et raisons affichés) et lui pousse un fichier
-de test sans secret, `droneviewer-test.txt` : vérifiez qu'il arrive
-bien sur votre téléphone et acceptez-le. Aucun mot de passe n'est
-créé par le test. En cas d'égalité de score, rien n'est envoyé :
-connectez ou appairez le téléphone en Bluetooth, rapprochez-le,
-réessayez.
+La carte pousse un fichier de test sans secret,
+`droneviewer-test.txt`, vers le téléphone retenu : vérifiez qu'il
+arrive bien sur votre téléphone et acceptez-le. Aucun mot de passe
+n'est créé par le test. Si plusieurs téléphones sont possibles,
+rien n'est envoyé : rapprochez votre téléphone de la carte,
+associez `droneviewer` si proposé, puis réessayez.
 
 Seulement si le test est arrivé sur votre téléphone, bouton
 « Envoyer le mot de passe temporaire à cet appareil » : la carte
