@@ -49,6 +49,11 @@ que la carte est en point d'accès ou connectée à un réseau connu : on ne
 voit d'abord que l'utile du moment. Toucher un titre ouvre ou referme la
 rubrique.
 
+Chaque bouton d'action affiche « En cours… », puis la page revient
+exactement où elle était — même onglet, même rubrique, même position —
+avec un bandeau de résultat horodaté, succès ou échec. Pas de retour en
+haut de page, pas de double envoi.
+
 Dans la rubrique « Accès à l'administration », en bas de l'onglet
 Admin, une case « Exposer aussi l'admin sur le port 8080 », cochée par
 défaut : l'admin répond alors aussi en direct sur ce port depuis le
@@ -60,8 +65,9 @@ jour ; le service admin redémarre quelques secondes à l'enregistrement.
 Mot de passe oublié : au calme, en mode client, générez le fichier de
 récupération dans cette rubrique et gardez-le sur le téléphone. Fichier
 en clair, mot de passe temporaire robuste à usage unique, 30 jours.
-En terrain, depuis la partie publique du portail, lien
-« Récupération » : à côté de la carte, appui PWR de 1 à 3 s, envoyez le
+En terrain, depuis la partie publique du portail, bouton
+« Organisateur » en coin, puis « Récupération mot de passe » : à côté
+de la carte, appui PWR de 1 à 3 s, envoyez le
 fichier en Bluetooth à droneviewer dans les 5 minutes, puis
 connectez-vous à l'admin avec le mot de passe temporaire du fichier.
 Le changement de mot de passe est demandé aussitôt, avant tout autre
