@@ -32,7 +32,10 @@ apparente est assumée et nécessaire. Elle est bornée :
   carte vers le téléphone retenu, envoi réessayé pendant
   5 minutes, annulation possible. Si plusieurs téléphones sont
   possibles, le premier qui répond et accepte obtient le
-  fichier : l'opérateur, à l'initiative, est très probablement
+  fichier. Un téléphone déjà associé à la carte par le passé,
+  même désappairé depuis, passe nettement devant les inconnus
+  dans le choix du candidat ; l'historique d'association reste
+  local à la carte. L'opérateur, à l'initiative, est très probablement
   ce premier ; sinon il recommence, nouveau temporaire, ancien
   invalidé. 3 tests au plus par fenêtre.
   Seulement après ce

@@ -84,7 +84,8 @@ d'accès). Puis elle pousse un fichier de test sans secret,
 `droneviewer-test.txt`, vers le téléphone retenu et réessaie
 pendant 5 minutes : acceptez le fichier, sans réappuyer.
 Bouton « Annuler » si besoin. Aucun mot de passe n'est créé par
-le test. Si plusieurs téléphones sont possibles, le premier qui
+le test. Un téléphone déjà associé à la carte par le passé passe
+devant les inconnus. Si plusieurs téléphones restent possibles, le premier qui
 répond et accepte obtient le fichier : l'opérateur, à
 l'initiative, est très probablement ce premier. Si ce n'était
 pas votre téléphone, recommencez.
