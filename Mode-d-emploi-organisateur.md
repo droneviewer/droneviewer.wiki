@@ -26,7 +26,8 @@
 
 - **Point d'accès (AP)** : le rush, l'action, le grand moment. Sur le
   terrain, spectateurs connectés, flux en cours. L'admin y montre
-  d'abord l'opérationnel, en peu de clics et peu de scroll.
+  d'abord l'opérationnel, en peu de clics et peu de scroll : textes
+  courts, l'opérateur a mieux à faire que lire.
 - **Client d'un réseau connu** : le moment plus calme, au chaud,
   moins de stress. C'est là qu'on prend le temps de réfléchir aux
   réglages, de mettre à jour, de préparer la prochaine sortie.
