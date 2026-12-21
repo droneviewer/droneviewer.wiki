@@ -158,3 +158,7 @@ l'hébergeur ; l'origine ne doit pas être joignable
 directement sans passer par le CDN quand l'hébergeur le
 permet. Le captcha du formulaire d'invitation reste en place
 en seconde ligne.
+
+## Web Bluetooth et Puppeteer, écartés pour la récupération
+
+Web Bluetooth parle au Bluetooth Low Energy en GATT depuis Chrome, en contexte sécurisé, avec sélection manuelle de l appareil. Il ne fait ni association Bluetooth classique, ni envoi de fichier OBEX Object Push vers le téléphone. Puppeteer automatise le sélecteur d appareils Chrome pour tester une application Web Bluetooth, avec un vrai appareil à portée. Utile un jour pour tester une fonction BLE, pas pour pousser le mot de passe temporaire, qui reste en Bluetooth classique côté carte.
