@@ -6,7 +6,8 @@
   elle s'y connecte en cliente ; sinon elle émet son point d'accès ouvert
   `droneviewer` (192.168.4.1).
 - **Bouton PWR** de la carte : appui court = bascule AP ↔ client, sans
-  condition ; appui long (≥ 3 s) = arrêt propre. Le bouton RST est un
+  condition ; appui de 1 à 3 s = fenêtre de récupération Bluetooth ;
+  appui long (≥ 3 s) = arrêt propre. Le bouton RST est un
   reset matériel, ne pas y toucher.
 - **LED** : fixe en mode client, clignotante en mode point d'accès.
 - **Bluetooth** : en début de session, l'annonce indique le mode et
@@ -55,6 +56,15 @@ réseau local ou le point d'accès, protégée par son mot de passe.
 Décochée, elle n'écoute qu'en local sur la carte et reste accessible
 par `/admin` sur le portail. Le choix persiste et survit aux mises à
 jour ; le service admin redémarre quelques secondes à l'enregistrement.
+
+Mot de passe oublié : au calme, en mode client, générez le fichier de
+récupération dans cette rubrique et gardez-le sur le téléphone. Fichier
+en clair, jeton à usage unique, 30 jours, sans le mot de passe. En
+terrain : appui PWR de 1 à 3 s, envoyez le fichier en Bluetooth à
+droneviewer dans les 5 minutes, puis `/admin/recovery` pour choisir un
+nouveau mot de passe. Supprimez le fichier après usage, régénérez-en un
+au calme. Le changement de mot de passe est indisponible en mode point
+d'accès.
 
 Réglages principaux : réseaux Wi-Fi connus et colonne Internet Gateway
 (radio exclusif, « Aucun » possible, hotspot téléphone en 2,4 GHz),
