@@ -39,7 +39,6 @@ et ordonnées selon le mode, du plus utile au moins nécessaire.
 ## Administration
 
 L'admin, protégée par mot de passe, reste disponible pendant la diffusion.
-Sur téléphone, ses champs longs tiennent dans la largeur de l'écran.
 Le bouton « Portail », dans l'en-tête à droite du globe Internet, ramène à la partie publique ;
 symétriquement, le bouton « Organisateur » du portail ouvre l'admin.
 En haut, le « Now playing » dit d'un coup d'œil ce qui se passe : source du
@@ -88,6 +87,17 @@ détermine l'appareil de l'opérateur par scoring (fréquence
 d'apparition, proximité avec les appareils ayant déjà ouvert l'admin,
 présence Bluetooth/Wi-Fi). Le changement volontaire de mot de passe
 reste indisponible en mode point d'accès.
+
+Avant le vrai envoi, bouton « Test BT MAC » (page publique
+Récupération ou rubrique Accès de l'admin) : fenêtre PWR ouverte,
+écran Bluetooth des réglages du téléphone ouvert pour être visible,
+puis le bouton. La carte désigne l'appareil candidat du scoring
+(MAC tronquée, score et raisons affichés) et lui pousse un fichier
+de test sans secret, `droneviewer-test.txt` : vérifiez qu'il arrive
+bien sur votre téléphone et acceptez-le. Aucun mot de passe n'est
+créé ni consommé par le test. En cas d'égalité de score, rien n'est
+envoyé : connectez ou appairez le téléphone en Bluetooth,
+rapprochez-le, réessayez. iOS ne reçoit pas de fichier OBEX.
 
 Réglages principaux : réseaux Wi-Fi connus et colonne Internet Gateway
 (radio exclusif, « Aucun » possible, hotspot téléphone en 2,4 GHz),
