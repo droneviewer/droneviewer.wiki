@@ -142,9 +142,13 @@ demande elle-même l'association, acceptez sur le téléphone
 (le nom Bluetooth affiché dépend du mode, client ou point
 d'accès). Un appareil connecté, par exemple un partage
 Bluetooth Internet en cours, n'est pas purgé. Puis elle pousse un fichier de test sans secret,
-`droneviewer-test.txt`, vers le téléphone retenu et réessaie
-pendant 5 minutes : acceptez le fichier, sans réappuyer.
-Acceptez le fichier, sans réappuyer.
+`droneviewer-test-transfert.html` — test de transfert
+seulement, aucun mot de passe dedans — vers le téléphone
+retenu et réessaie pendant 5 minutes : acceptez le fichier,
+sans réappuyer. Le bouton d'envoi du mot de passe temporaire
+reste grisé tant que ce test n'a pas réussi, transfert
+confirmé ; il devient actif ensuite, et se regrise en cas
+d'annulation ou d'expiration.
 L'accès aux contacts ou à la SIM côté téléphone n'est pas
 requis pour recevoir ce fichier : ce sont d'autres profils
 Bluetooth, sans rapport avec l'envoi de fichier. Le
