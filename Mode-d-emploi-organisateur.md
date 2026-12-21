@@ -39,6 +39,8 @@ et ordonnées selon le mode, du plus utile au moins nécessaire.
 ## Administration
 
 L'admin, protégée par mot de passe, reste disponible pendant la diffusion.
+Le bouton « Portail », en coin bas droit, ramène à la partie publique ;
+symétriquement, le bouton « Organisateur » du portail ouvre l'admin.
 En haut, le « Now playing » dit d'un coup d'œil ce qui se passe : source du
 flux, débit, spectateurs, mode Wi-Fi, Internet Gateway, enregistreur,
 relais. Un globe indique l'accès Internet, avec la température météo quand
