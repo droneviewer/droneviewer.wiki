@@ -135,6 +135,8 @@ depuis la partie publique du portail, bouton « Organisateur » en
 coin, puis « Récupération mot de passe » : à côté de la carte,
 aucun appui sur la carte, écran Bluetooth du téléphone ouvert,
 bouton « Test BT MAC », qui ouvre lui-même la fenêtre Bluetooth.
+La partie récupération Bluetooth est la même en publique et
+dans l'admin : mêmes boutons, états et sablier.
 Pas besoin d'avoir associé le téléphone avant : au début de la
 séquence, la carte purge ses anciennes associations Bluetooth
 non connectées, qui peuvent bloquer sans rien montrer, puis
