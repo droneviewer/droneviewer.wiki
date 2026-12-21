@@ -130,6 +130,10 @@ Décochée, elle n'écoute qu'en local sur la carte et reste accessible
 par `/admin` sur le portail. Le choix persiste et survit aux mises à
 jour ; le service admin redémarre quelques secondes à l'enregistrement.
 
+Dans la même rubrique, sous-section repliée « Se déconnecter de
+l'admin », bouton « Déconnecter de l'admin » : le navigateur redemande
+le mot de passe, annulez la demande pour rester déconnecté.
+
 Mot de passe oublié : rien à préparer à l'avance. En terrain,
 depuis la partie publique du portail, bouton « Organisateur » en
 coin, puis « Récupération mot de passe » : à côté de la carte,
