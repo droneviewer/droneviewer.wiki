@@ -55,8 +55,9 @@ d'abord : relais, enregistrement, bascule, Internet Gateway, services
 utiles au vol. En client, le multimédia d'abord : enregistrement,
 démo, relais, services dont le DLNA hors vol. La rubrique Mise à jour
 est repliée par défaut dans les deux modes ; son titre montre le nombre
-de commits en attente et un bouton vers l'onglet News, le retour en
-arrière est dedans.
+de commits en attente par rapport au code réellement installé sur la
+carte, pas seulement à la dernière release, et un bouton vers
+l'onglet News ; le retour en arrière est dedans.
 
 Chaque bouton d'action affiche « En cours… », puis la page revient
 exactement où elle était — même onglet, même rubrique, même position —
