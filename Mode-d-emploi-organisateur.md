@@ -196,6 +196,16 @@ contacts, SIM et audio désactivés ; il ne reste aucun profil
 fichier est initié par la carte pendant la récupération,
 pas en touchant droneviewer dans la liste Android.
 
+Le choix du téléphone repose sur un score interne, jamais
+affiché à l'écran terrain : passé associé, nom cohérent,
+fréquence et récence, visibilité, partage annoncé ou actif.
+Pour un téléphone opérateur établi sur cette carte, la
+référence interne est 185 ; le 2026-12-21, le téléphone de
+l'opérateur était à 179, soit 97 % de cette référence, loin
+devant les inconnus. Ce score classe seulement les
+candidats, le premier qui répond et accepte obtient le
+fichier en cas d'égalité.
+
 Seulement si le test est arrivé sur votre téléphone, bouton
 « Envoyer le mot de passe temporaire à cet appareil » : la carte
 génère un temporaire robuste, groupes lisibles sans caractères
