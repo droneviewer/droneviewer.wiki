@@ -77,21 +77,24 @@ depuis la partie publique du portail, bouton « Organisateur » en
 coin, puis « Récupération mot de passe » : à côté de la carte,
 aucun appui sur la carte, écran Bluetooth du téléphone ouvert,
 bouton « Test BT MAC », qui ouvre lui-même la fenêtre Bluetooth.
-Si le téléphone propose d'associer `droneviewer`, acceptez :
-la carte accepte automatiquement toute demande d'association,
-sans code ni confirmation de son côté.
-La carte pousse un fichier de test sans secret,
-`droneviewer-test.txt`, vers le téléphone retenu : vérifiez qu'il
-arrive bien sur votre téléphone et acceptez-le. Aucun mot de passe
-n'est créé par le test. Si plusieurs téléphones sont possibles,
-rien n'est envoyé : rapprochez votre téléphone de la carte,
-associez `droneviewer` si proposé, puis réessayez.
+Pas besoin d'avoir associé le téléphone avant : si besoin, la
+carte demande elle-même l'association, acceptez sur le téléphone
+(le nom Bluetooth affiché dépend du mode, client ou point
+d'accès). Puis elle pousse un fichier de test sans secret,
+`droneviewer-test.txt`, vers le téléphone retenu et réessaie
+pendant 5 minutes : acceptez le fichier, sans réappuyer.
+Bouton « Annuler » si besoin. Aucun mot de passe n'est créé par
+le test. Si plusieurs téléphones sont possibles, le premier qui
+répond et accepte obtient le fichier : l'opérateur, à
+l'initiative, est très probablement ce premier. Si ce n'était
+pas votre téléphone, recommencez.
 
 Seulement si le test est arrivé sur votre téléphone, bouton
 « Envoyer le mot de passe temporaire à cet appareil » : la carte
 génère un temporaire robuste, groupes lisibles sans caractères
 ambigus, et pousse `droneviewer-recuperation.txt` vers ce téléphone
-confirmé. Acceptez le fichier. Le temporaire n'est actif
+confirmé, association demandée par la carte si besoin et envoi
+réessayé pendant 5 minutes. Acceptez le fichier. Le temporaire n'est actif
 qu'après transfert confirmé complet, 10 minutes, usage unique,
 cinq essais de connexion au plus ; échec ou refus de transfert =
 temporaire jeté, non activé, pas de doute de réception.
