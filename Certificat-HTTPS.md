@@ -1,7 +1,7 @@
 # Certificat HTTPS — les trois choix de l'administration
 
-Dans l'admin, onglet Système, Accès à l'administration,
-Certificat :
+Dans l'admin, onglet Système, rubrique « Certificat »,
+catégorie en soi :
 
 - **Pas de certificat** : situation actuelle, rien de
   particulier. HTTP local seulement, perte de fonctionnalités
