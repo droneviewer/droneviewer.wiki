@@ -23,7 +23,12 @@ aucun mot de passe Wi-Fi.
    ou rester indisponible en http local (Chrome Android refuse les
    capteurs hors contexte sécurisé) : un message le dit dans le
    masque, glissez alors le doigt pour déplacer la cible sur les
-   boutons, ou touchez directement le bouton.
+   boutons, ou touchez directement le bouton. En HTTPS (certificat
+   auto-signé accepté), les capteurs sont disponibles.
+   L'entrée en masque demande le plein écran paysage ; quitter le
+   plein écran ne quitte pas le masque. Les boutons Lentille − et +
+   règlent la correction optique : le réglage est conservé dans le
+   navigateur, plein écran ou fenêtre, d'une visite à l'autre.
 5. Si le bouton ne bascule pas, tapez à la main l'adresse indiquée sur la
    page d'accueil : `http://192.168.4.1/` en mode point d'accès, ou
    `droneviewer.local`.
@@ -33,14 +38,3 @@ aucun mot de passe Wi-Fi.
 
 La séquence complète, en captures, est dans
 [Sur le terrain en mode point d'accès](Sur-le-terrain-en-mode-point-d-acces).
-
-En mode client seulement (boîtier connecté au Wi-Fi de la maison,
-jamais en point d'accès terrain), une icône TV apparaît en haut à
-droite de la vidéo. Touchez-la : le boîtier cherche les TV
-Chromecast et Android TV du même réseau et envoie le direct à la
-seule TV trouvée, ou vous laisse choisir s'il y en a plusieurs.
-Aucune adresse à recopier. Si aucune TV n'apparaît, vérifiez
-qu'elle est allumée et sur le même Wi-Fi ; un lien de secours
-replié reste disponible dans le panneau. L'image TV passe en
-HLS, donc avec plus de retard que sur le téléphone. La galerie
-DLNA reste pour les vidéos enregistrées, hors vol.
