@@ -15,9 +15,14 @@ catégorie en soi :
   alertes — coming soon. Choix grisé, indisponible.
 
 Le portail captif reste en HTTP, ouvert tout seul par les
-téléphones. HTTPS s'ajoute sur le port 8443, même page, admin
-par `/admin`, récupération par `/recovery`, capteurs SBS en
-contexte sécurisé. Aucun certificat, aucune clé et aucun
+téléphones, et il n'est jamais redirigé vers le HTTPS
+auto-signé. Les spectateurs restent donc sans certificat et
+sans alerte par défaut. Si l'opérateur choisit le certificat
+auto-signé, HTTPS s'ajoute sur le port 8443 et l'administration
+propose volontairement les liens vers l'administration et la
+vue masque en HTTPS, avec l'alerte du navigateur à accepter.
+Le menu organisateur de la vue publique propose aussi le
+masque en HTTPS dans ce seul cas, pour les capteurs SBS. Aucun certificat, aucune clé et aucun
 domaine personnel dans le projet public : mécanisme générique
 seulement, clé auto-signée générée et gardée sur la carte.
 
