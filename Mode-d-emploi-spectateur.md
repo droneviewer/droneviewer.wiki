@@ -33,3 +33,12 @@ aucun mot de passe Wi-Fi.
 
 La séquence complète, en captures, est dans
 [Sur le terrain en mode point d'accès](Sur-le-terrain-en-mode-point-d-acces).
+
+En mode client seulement (boîtier connecté au Wi-Fi de la maison,
+jamais en point d'accès terrain), une icône d'envoi vers un écran
+apparaît en haut à droite de la vidéo : elle propose les écrans
+Chromecast et Android TV du même réseau. Selon le navigateur et
+l'écran, l'envoi peut ne pas trouver d'écran ; un lien de secours
+à ouvrir dans le navigateur de la TV est alors affiché. L'image TV
+passe en HLS, donc avec plus de retard que sur le téléphone. La
+galerie DLNA reste pour les vidéos enregistrées, hors vol.
