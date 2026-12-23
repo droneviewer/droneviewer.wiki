@@ -12,11 +12,7 @@ catégorie en soi :
   navigateur affiche un avertissement pouvant perturber la
   confiance des spectateurs, puis le contexte devient sécurisé.
 - **Certificat standard** : toutes fonctionnalités sans
-  alertes. Synchronisation depuis le serveur à prévoir
-  ultérieurement, quand le nom de domaine sera réglé ; pour
-  l'instant le choix est présent, la synchro est inactive, et
-  HTTPS démarre seulement si un certificat et sa clé ont été
-  déposés sur la carte par l'opérateur.
+  alertes — coming soon. Choix grisé, indisponible.
 
 Le portail captif reste en HTTP, ouvert tout seul par les
 téléphones. HTTPS s'ajoute sur le port 8443, même page, admin
