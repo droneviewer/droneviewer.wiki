@@ -143,6 +143,8 @@ Décochée, elle n'écoute qu'en local sur la carte et reste accessible
 par `/admin` sur le portail. Le choix persiste et survit aux mises à
 jour ; le service admin redémarre quelques secondes à l'enregistrement.
 
+Rubrique « Debug », onglet Système, désactivée par défaut : cochée, la page publique affiche un bouton sobre « Copier les logs » qui copie en un clic les journaux du navigateur du spectateur (erreurs et événements de la page, sans mot de passe ni secret), à coller dans un message de diagnostic. À éteindre après usage.
+
 Dans la même rubrique, sous-section repliée « Se déconnecter de
 l'admin », bouton « Déconnecter de l'admin » : le navigateur redemande
 le mot de passe, annulez la demande pour rester déconnecté.
