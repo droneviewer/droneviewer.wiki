@@ -48,6 +48,51 @@ même nom, au lieu de revenir au nom déduit du réseau local.
 En point d'accès, l'adresse fixe des spectateurs reste
 `192.168.4.1`.
 
+## Qualité vidéo dans l'application de vol : 720P ou 1080P
+
+Dans l'écran de diffusion RTMP personnalisée de l'application de vol,
+le choix **720P / 1080P** mérite attention, ainsi que le débit qui
+l'accompagne. Sur un drone dont le retour vidéo est en 720p, le
+1080P n'apporte pas de détail supplémentaire : l'image est agrandie,
+mais chaque spectateur doit décoder une image plus grande. Le
+**720P est donc le réglage recommandé**, avec le débit le plus bas
+qui reste agréable à regarder.
+
+Ce qui charge le réseau, c'est d'abord le **débit** du flux. Lors du
+premier essai réel du 24 décembre 2026, le flux reçu en 1920×1080
+représentait environ **5,2 Mbit/s** en moyenne, bande son comprise.
+À débit égal, passer de 720P à 1080P change peu la bande passante,
+mais si le 1080P s'accompagne d'un débit plus élevé, toutes les
+conséquences ci-dessous augmentent en proportion.
+
+- **Réseau local et nombre de spectateurs** : chaque spectateur
+  reçoit sa propre copie du flux. En point d'accès, l'unique radio
+  de la carte porte en même temps la réception du téléphone pilote
+  et l'émission vers chaque spectateur, sur le même canal. À
+  5,2 Mbit/s, trois spectateurs représentent déjà environ
+  5,2 Mbit/s en réception plus 15,6 Mbit/s en émission, avant les
+  retransmissions Wi-Fi. Réduire le débit, par exemple vers
+  2 à 3 Mbit/s en 720P, laisse donc de la place à davantage de
+  spectateurs et réduit le risque de délai ou de saccades.
+- **Relais vers un service Internet** : renvoyer le flux vers un
+  service Internet consomme le débit du flux en données montantes,
+  en continu. À 5,2 Mbit/s, comptez environ **2,3 Go par heure** ;
+  à 2,5 Mbit/s, environ **1,1 Go par heure**. C'est la connexion
+  qui sert de sortie Internet qui paie cette consommation.
+- **Nécessité d'une Internet Gateway (IG)** : en mode point
+  d'accès seul, la carte n'a pas d'accès Internet, donc le relais
+  vers un service Internet est impossible sans Internet Gateway,
+  par exemple le partage de connexion du téléphone pilote. Dans ce
+  cas, la radio porte en plus ce trafic de relais, et la
+  consommation de données est celle du forfait du téléphone qui
+  partage sa connexion. En mode client d'une box, ou en mode point
+  d'accès + client attaché à une box, la sortie Internet passe par
+  la box et l'Internet Gateway n'est pas nécessaire pour ce relais.
+
+En résumé : **720P, débit modéré, et relais Internet seulement si
+une sortie Internet est réellement disponible** — box en mode
+client ou combiné, Internet Gateway en point d'accès terrain.
+
 ## Les moments
 
 - **Point d'accès (AP)** : le rush, l'action, le grand moment. Sur le
