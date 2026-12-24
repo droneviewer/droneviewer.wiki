@@ -5,8 +5,9 @@ mode client, quel que soit le choix coché dans l'admin. Les
 certificats auto-signés sont provisionnés d'avance sur la carte
 au démarrage du portail, avant la première requête HTTPS, pour
 les noms et adresses connus : nom seul, noms locaux probables
-en `.local`, `.home`, `.lan`, `.box` et `.internal`, adresse du
-point d'accès, adresse cliente et nom/adresse Tailscale si
+en `.local`, `.home`, `.lan`, `.box` et `.internal`, adresse
+fixe et maîtrisée du point d'accès `192.168.4.1`, adresse
+cliente et nom/adresse Tailscale si
 détectables, sans nom public ni certificat standard. Chaque nom a son propre certificat,
 cohérent avec l'URL appelée : naviguer vers le nom maison ne
 présente plus le certificat du nom local. Le nom demandé par le
@@ -22,7 +23,11 @@ standard du domaine acquis, donc sa durée est très longue,
 100 ans par défaut, sans gestion dédiée : la carte ne régénère
 un certificat que si son expiration approche, à moins de
 30 jours par défaut, ou si le certificat ou sa clé devient
-illisible ou incohérent. Le choix
+illisible ou incohérent. Pour `192.168.4.1`, adresse que le
+projet maîtrise, un ancien certificat court qui la couvrait
+est remplacé une fois par son certificat dédié de 100 ans,
+provisionné avant la première requête HTTPS ; sans SNI, cas
+d'une URL en adresse IP, l'adresse locale visée le choisit. Le choix
 règle le comportement proposé, pas l'existence de l'écoute.
 
 Dans l'admin, onglet Système, rubrique « Certificat »,
