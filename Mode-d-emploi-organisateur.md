@@ -1,15 +1,23 @@
 # Mode d'emploi organisateur / admin
 
-## Les deux modes Wi-Fi
+## Les modes Wi-Fi
 
 - **Au démarrage**, la carte cherche un réseau Wi-Fi connu (box) : trouvé,
   elle s'y connecte en cliente ; sinon elle émet son point d'accès ouvert
   `droneviewer` (192.168.4.1).
-- **Bouton PWR** de la carte : appui court = bascule AP ↔ client, sans
-  condition ; appui de 1 à 3 s = rien ; appui long (≥ 3 s) =
-  arrêt propre. Le bouton RST est un
-  reset matériel, ne pas y toucher.
-- **LED** : fixe en mode client, clignotante en mode point d'accès.
+- **Administration, rubrique Mode Wi-Fi** : trois choix, **Client**,
+  **Point d'accès** et **Point d'accès + client**. Le choix coché est
+  toujours le mode en cours. Le mode combiné garde les spectateurs sur
+  le Wi-Fi ouvert `droneviewer` pendant que la carte est aussi cliente
+  d'une box connue, sur le même canal radio ; il facilite les tests
+  sans faire changer les spectateurs de Wi-Fi. Il n'est jamais imposé
+  au démarrage, dont la règle ci-dessus est inchangée.
+- **Bouton PWR** de la carte : appui court = point d'accès → client,
+  ou client / point d'accès + client → point d'accès, sans condition ;
+  appui de 1 à 3 s = rien ; appui long (≥ 3 s) = arrêt propre. Le
+  bouton RST est un reset matériel, ne pas y toucher.
+- **LED** : fixe en mode client, clignotante dès que le point d'accès
+  spectateurs émet, y compris en mode combiné.
 - **Bluetooth** : en début de session, l'annonce indique le mode et
   l'adresse, par exemple `droneviewer AP droneviewer 192.168.4.1`.
 
@@ -32,7 +40,7 @@ même nom, au lieu de revenir au nom déduit du réseau local.
 En point d'accès, l'adresse fixe des spectateurs reste
 `192.168.4.1`.
 
-## Les deux moments
+## Les moments
 
 - **Point d'accès (AP)** : le rush, l'action, le grand moment. Sur le
   terrain, spectateurs connectés, flux en cours. L'admin y montre
@@ -41,8 +49,14 @@ En point d'accès, l'adresse fixe des spectateurs reste
 - **Client d'un réseau connu** : le moment plus calme, au chaud,
   moins de stress. C'est là qu'on prend le temps de réfléchir aux
   réglages, de mettre à jour, de préparer la prochaine sortie.
+- **Point d'accès + client** : les spectateurs restent sur le Wi-Fi
+  `droneviewer` à l'adresse fixe 192.168.4.1 pendant que la carte
+  garde son adresse sur le réseau connu pour l'administration, le
+  Cast et Internet. Une seule radio impose le même canal ; un
+  changement de canal peut couper brièvement les spectateurs, et
+  Internet n'est jamais redistribué au point d'accès.
 
-L'admin s'adapte à ces deux moments : rubriques ouvertes, refermées
+L'admin s'adapte à ces moments : rubriques ouvertes, refermées
 et ordonnées selon le mode, du plus utile au moins nécessaire.
 
 ## Administration
