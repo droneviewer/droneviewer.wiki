@@ -24,7 +24,11 @@ aucun mot de passe Wi-Fi.
    capteurs hors contexte sécurisé) : un message le dit dans le
    masque, glissez alors le doigt pour déplacer la cible sur les
    boutons, ou touchez directement le bouton. En HTTPS (certificat
-   auto-signé accepté), les capteurs sont disponibles. La cible
+   auto-signé accepté), les capteurs sont disponibles. Si vous
+   entrez en masque depuis HTTP, une petite mention au bas de
+   chaque œil rappelle au démarrage que HTTPS simplifie la
+   navigation et donne le lien correspondant, puis elle s'efface
+   pour libérer la vue. La cible
    ne s'initialise que lorsque le téléphone est en paysage et
    vertical, dans le masque : un message sobre le demande tant
    que cette posture n'est pas tenue, puis la cible repart au
