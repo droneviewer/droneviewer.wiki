@@ -107,14 +107,18 @@ par rapport au code réellement installé sur la carte, pas seulement à
 la dernière release ; le bouton vers l'onglet News et le point sur
 Système n'apparaissent que s'il y a au moins un commit en attente,
 et le bouton **Mettre à jour** est grisé quand le code est à jour.
-Le retour en arrière est dedans.
+Après une mise à jour réussie, la recherche est relancée
+automatiquement et le titre affiche explicitement « 0 commit en
+attente · code à jour » quand il ne reste rien à installer. Le
+retour en arrière est dedans.
 
 ### Mise à jour, en détail
 
 Rien n'est automatique : la carte ne se met à jour que sur le bouton
 **Mettre à jour** de la rubrique Mise à jour (onglet Système), carte
 connectée à internet, et c'est refusé pendant un flux. Le bouton
-**Vérifier les mises à jour** ne fait que comparer. Le champ de
+**Vérifier les mises à jour** ne fait que comparer et relit le
+compteur sans attendre l’expiration du cache. Le champ de
 réglage de l'URL du dépôt source, sous ces boutons, ne sert qu'à
 pointer vers un autre dépôt ou un manifeste de release.
 
