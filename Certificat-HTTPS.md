@@ -24,8 +24,10 @@ catégorie en soi :
 
 - **Pas de certificat** : les spectateurs restent en HTTP sans
   alerte. Seule une petite mention au démarrage de la vue SBS
-  rappelle que HTTPS simplifie la navigation dans le masque et
-  donne le lien correspondant, puis elle s'efface ; l'adresse
+  rappelle que HTTPS simplifie la navigation dans le masque, le
+  mot HTTPS étant le lien correspondant, puis elle s'efface ; en
+  vue unique et mode client, une mention similaire rappelle que
+  HTTPS simplifie le Cast. L'adresse
   HTTPS sur le port standard 443 répond si on l'ouvre.
 - **Certificat auto-signé** : l'administration, le menu
   organisateur et la même mention SBS proposent volontairement
