@@ -16,23 +16,25 @@ local nouveau mais valide peut recevoir son certificat à la
 première requête, dans une limite de nombre et de fréquence qui
 empêche un balayage de noms de remplir la carte ; un nom public
 ne reçoit aucun certificat auto-signé. Clés en droits 600,
-générées et gardées sur la carte, jamais exportées. Le choix
+générées et gardées sur la carte, jamais exportées. Cette
+solution auto-signée est éphémère, en attente du certificat
+standard du domaine acquis, donc sa durée est très longue,
+100 ans par défaut, sans gestion dédiée : la carte ne régénère
+un certificat que si son expiration approche, à moins de
+30 jours par défaut, ou si le certificat ou sa clé devient
+illisible ou incohérent. Le choix
 règle le comportement proposé, pas l'existence de l'écoute.
 
 Dans l'admin, onglet Système, rubrique « Certificat »,
 catégorie en soi :
 
 - **Pas de certificat** : les spectateurs restent en HTTP sans
-  alerte. Seule une petite mention au démarrage de la vue SBS
-  rappelle que HTTPS simplifie la navigation dans le masque, le
-  mot HTTPS étant le lien correspondant, puis elle s'efface ; en
-  vue unique et mode client, une mention similaire rappelle que
-  HTTPS simplifie le Cast. L'adresse
-  HTTPS sur le port standard 443 répond si on l'ouvre.
-- **Certificat auto-signé** : l'administration, le menu
-  organisateur et la même mention SBS proposent volontairement
-  les liens HTTPS pour l'opérateur et la vue masque, avec
-  l'alerte du navigateur à accepter, puis le contexte devient sécurisé pour les capteurs
+  alerte et aucun lien HTTPS n'est proposé, mais l'adresse
+  HTTPS sur le port standard 443 répond si on la saisit.
+- **Certificat auto-signé** : l'administration et le menu
+  organisateur proposent volontairement les liens HTTPS pour
+  l'opérateur et la vue masque, avec l'alerte du navigateur à
+  accepter, puis le contexte devient sécurisé pour les capteurs
   SBS et la géolocalisation. Les spectateurs restent en HTTP.
 - **Certificat standard** : toutes fonctionnalités sans
   alertes — coming soon. Choix grisé, indisponible.
