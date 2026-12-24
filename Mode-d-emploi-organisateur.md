@@ -104,8 +104,10 @@ multimédia d'abord : enregistrement, démo, relais, DLNA, bascule,
 réseaux. La rubrique Mise à jour, dans Système, est repliée par défaut
 dans les deux modes ; son titre montre le nombre de commits en attente
 par rapport au code réellement installé sur la carte, pas seulement à
-la dernière release, et un bouton vers l'onglet News ; le retour en
-arrière est dedans.
+la dernière release ; le bouton vers l'onglet News et le point sur
+Système n'apparaissent que s'il y a au moins un commit en attente,
+et le bouton **Mettre à jour** est grisé quand le code est à jour.
+Le retour en arrière est dedans.
 
 ### Mise à jour, en détail
 
